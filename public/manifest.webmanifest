@@ -1,0 +1,17 @@
+{
+  "name": "AI Background Remover",
+  "short_name": "AI BG Remover",
+  "description": "Professional background removal in your browser. 100% private and free.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#a855f7",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
