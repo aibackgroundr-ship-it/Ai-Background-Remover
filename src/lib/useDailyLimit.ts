@@ -24,7 +24,7 @@ function readRecord(): DailyRecord {
     if (!raw) return { date: todayStr(), count: 0, shared: {} };
     const rec = JSON.parse(raw) as DailyRecord;
     if (rec.date !== todayStr()) return { date: todayStr(), count: 0, shared: {} };
-    return { shared: {}, ...rec };
+    return { ...rec, shared: rec.shared || {} };
   } catch {
     return { date: todayStr(), count: 0, shared: {} };
   }

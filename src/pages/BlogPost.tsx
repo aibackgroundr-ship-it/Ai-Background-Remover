@@ -1,3 +1,4 @@
+import React from "react";
 import { Link, useRoute } from "wouter";
 import { Calendar, Clock, ArrowRight, ArrowLeft, Share2 } from "lucide-react";
 import { SEO } from "@/components/SEO";
@@ -75,8 +76,8 @@ function parseMarkdown(md: string): BlockNode[] {
   return blocks;
 }
 
-function renderInline(text: string): (string | JSX.Element)[] {
-  const out: (string | JSX.Element)[] = [];
+function renderInline(text: string): (string | React.ReactNode)[] {
+  const out: (string | React.ReactNode)[] = [];
   let remaining = text;
   let key = 0;
   while (remaining.length > 0) {
